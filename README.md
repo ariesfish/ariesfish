@@ -41,10 +41,6 @@ The rest is tools I wanted and couldn't find: [pie](https://github.com/ariesfish
 - ⚔️ **[sanguo](https://github.com/ariesfish/sanguo)** - A full-2D remake of a classic turn-based Three Kingdoms grand strategy game: 50 cities and passes, 300 officers, zero WebGL.
 - 🚚 **[shuttle](https://github.com/ariesfish/shuttle)** - Management plane and cluster agent for model-serving deployments across accelerator clusters (Go, ADR-driven).
 
-## Activity
-
-![GitHub Contribution Graph](https://ghchart.rshah.org/ariesfish)
-
 ## Connect
 
 [![Email](https://img.shields.io/badge/-zzlyldy@gmail.com-8B89CC?style=flat-square&logo=gmail&logoColor=white)](mailto:zzlyldy@gmail.com)
